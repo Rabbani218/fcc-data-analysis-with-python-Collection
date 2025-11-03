@@ -104,4 +104,4 @@ This project portfolio is licensed under the MIT License. See the `LICENSE` file
 
 ## ✨ Acknowledgments
 
-A special thank you to **Quincy Larson** and the entire **freeCodeCamp.org** team for creating this comprehensive and challenging curriculum, which provides invaluable, accessible education for all.
+A special thank you to **Quincy Larson** and the entire **freeCodeCamp.org** team for creating this comprehensive and challenging curriculum, which provides invaluable, accessible education for all. 
